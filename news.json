@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:39:55.178411Z",
+  "updated_at": "2026-12-05T20:25:32.926751Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -71,7 +71,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T12:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-05T07:39:55.178411Z",
+      "last_seen_at": "2026-12-05T20:25:32.926751Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -91,7 +91,19 @@
         "newsroom.intel.com",
         "pr.tsmc.com"
       ],
-      "ai_status": "error"
+      "ai_status": "translated",
+      "title_ko": "TSMC, 지속적인 미국 내 사업 확장 기념",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "기업·프로젝트"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-05T20:26:31.580970Z"
     },
     {
       "id": "f5142711b70477d19923faee",
@@ -100,7 +112,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T21:30:22Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-05T07:39:55.178411Z",
+      "last_seen_at": "2026-12-05T20:25:32.926751Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -180,7 +192,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-02T17:46:44Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-05T07:39:55.178411Z",
+      "last_seen_at": "2026-12-05T20:25:32.926751Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -199,7 +211,19 @@
         "federalregister.gov",
         "nist.gov"
       ],
-      "ai_status": "error"
+      "ai_status": "translated",
+      "title_ko": "NIST CSF 2.0 반도체 제조 프로필: 개정 초안 - 미국 국립표준기술연구소(.gov)",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "미국 연방정부"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-05T20:26:36.908244Z"
     },
     {
       "id": "0b4427e146faf8e12fbc17f3",
@@ -208,7 +232,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T15:38:42Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-05T07:39:55.178411Z",
+      "last_seen_at": "2026-12-05T20:25:32.926751Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -248,7 +272,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-11-19T08:00:00Z",
       "first_seen_at": "2026-11-19T15:41:49.471879Z",
-      "last_seen_at": "2026-12-05T07:39:55.178411Z",
+      "last_seen_at": "2026-12-05T20:25:32.926751Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -288,7 +312,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-11-18T10:41:56Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-05T07:39:55.178411Z",
+      "last_seen_at": "2026-12-05T20:25:32.926751Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -368,7 +392,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-11-13T08:00:00Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-05T07:39:55.178411Z",
+      "last_seen_at": "2026-12-05T20:25:32.926751Z",
       "categories": [
         "미국 연방정부"
       ],
