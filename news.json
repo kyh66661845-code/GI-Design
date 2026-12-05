@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:45:46.412974Z",
+  "updated_at": "2026-12-05T07:39:55.178411Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -30,7 +30,7 @@
       "id": "company-project",
       "name": "반도체 기업 공식 발표",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "id": "korean-us-en",
@@ -65,13 +65,42 @@
   ],
   "articles": [
     {
+      "id": "49e3330aaee9aaf7d099a963",
+      "title": "TSMC Celebrates Continued U.S. Expansion|Taiwan Semiconductor Manufacturing Company Limited - TSMC",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tY3FkU01BZFVUSElLcmc5NXRMaU9QMFpCTVU5YU5fdGlJbGFoV1QyVkFjMGVFa1RWdldNQ1VfdmRyWDZ5YTVYNmJKNVJ6dw?oc=5",
+      "publisher": "TSMC",
+      "published_at": "2026-12-04T12:00:00Z",
+      "first_seen_at": "2026-12-05T07:39:55.178411Z",
+      "last_seen_at": "2026-12-05T07:39:55.178411Z",
+      "categories": [
+        "기업·프로젝트"
+      ],
+      "source_ids": [
+        "company-project"
+      ],
+      "source_names": [
+        "반도체 기업 공식 발표"
+      ],
+      "kinds": [
+        "기업 공식"
+      ],
+      "allowed_domains": [
+        "investors.micron.com",
+        "news.samsung.com",
+        "news.skhynix.com",
+        "newsroom.intel.com",
+        "pr.tsmc.com"
+      ],
+      "ai_status": "error"
+    },
+    {
       "id": "f5142711b70477d19923faee",
       "title": "DOE’s Office of Critical Minerals and Energy Innovation and Industry Partners Launch $20.8 Million in PowerAmerica Projects To Strengthen U.S. Manufacturing and Semiconductor Innovation - Department of Energy (.gov)",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRUl4RGMxRG1VTXB3MG56TDgxcmtfWFZtS2lLWEROWWRSRTBkWXZBQ3VVeWl3bzZFbHNiRmpfMWI3cndMa2RfVXo5ZkFLOGdwTHgtZFkweWpFR3gzQmUzWGVrZTBYS2ZWZ290NHhCQTlRcGlwX0lxYlRZNWljaGk5SzhaSkFwblhWcGk4ZWhEQ01vR0plSGtxUnZOaGVnR29DLU1YLTNPSjdGSVk5eVY1R2Y2bExpVU14Y2JKeFRR?oc=5",
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T21:30:22Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-04T20:45:46.412974Z",
+      "last_seen_at": "2026-12-05T07:39:55.178411Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -90,7 +119,19 @@
         "federalregister.gov",
         "nist.gov"
       ],
-      "ai_status": "error"
+      "ai_status": "translated",
+      "title_ko": "미국 에너지부(DOE) 핵심 광물 및 에너지 혁신 사무국과 산업계 파트너들, 미국 제조 및 반도체 혁신 강화를 위해 2,080만 달러 규모의 파워아메리카 프로젝트 착수",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "미국 연방정부"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-05T07:41:39.372601Z"
     },
     {
       "id": "f00b5b23050c54fd997642d3",
@@ -118,7 +159,19 @@
         "federalregister.gov",
         "nist.gov"
       ],
-      "ai_status": "error"
+      "ai_status": "translated",
+      "title_ko": "CSF 2.0 반도체 제조 프로파일 - NIST 컴퓨터 보안 리소스 센터 | CSRC (.gov)",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "미국 연방정부"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-05T07:42:37.767475Z"
     },
     {
       "id": "a7b5b63239bb75e75128ebea",
@@ -127,7 +180,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-02T17:46:44Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-04T20:45:46.412974Z",
+      "last_seen_at": "2026-12-05T07:39:55.178411Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -155,7 +208,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T15:38:42Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-04T20:45:46.412974Z",
+      "last_seen_at": "2026-12-05T07:39:55.178411Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -174,7 +227,19 @@
         "federalregister.gov",
         "nist.gov"
       ],
-      "ai_status": "error"
+      "ai_status": "translated",
+      "title_ko": "IR 8546, 사이버보안 프레임워크 버전 2.0 반도체 제조 프로필 - NIST 컴퓨터 보안 리소스 센터 | CSRC (.gov)",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "미국 연방정부"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-05T07:44:53.022595Z"
     },
     {
       "id": "f50620f58936c422107b1e26",
@@ -183,7 +248,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-11-19T08:00:00Z",
       "first_seen_at": "2026-11-19T15:41:49.471879Z",
-      "last_seen_at": "2026-12-04T20:45:46.412974Z",
+      "last_seen_at": "2026-12-05T07:39:55.178411Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -223,7 +288,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-11-18T10:41:56Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-04T20:45:46.412974Z",
+      "last_seen_at": "2026-12-05T07:39:55.178411Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -303,7 +368,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-11-13T08:00:00Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-04T20:45:46.412974Z",
+      "last_seen_at": "2026-12-05T07:39:55.178411Z",
       "categories": [
         "미국 연방정부"
       ],
