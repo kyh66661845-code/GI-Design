@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:27:04.595550Z",
+  "updated_at": "2026-12-06T20:27:20.776919Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -71,7 +71,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T12:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-06T07:27:04.595550Z",
+      "last_seen_at": "2026-12-06T20:27:20.776919Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -112,7 +112,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T21:30:22Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-06T07:27:04.595550Z",
+      "last_seen_at": "2026-12-06T20:27:20.776919Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -186,46 +186,6 @@
       "ai_updated_at": "2026-12-05T07:42:37.767475Z"
     },
     {
-      "id": "a7b5b63239bb75e75128ebea",
-      "title": "NIST CSF 2.0 Semiconductor Manufacturing Profile: Revised Draft - National Institute of Standards and Technology (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWlVXN1RRWWRJbzdGZmktWW45WkFma1lEcTNkekU5YU56c2RlWWV3amF0d2dPVXB0bmMxWWVBeEtUODk1Z19VSTZ6U2c0VHljNk5EZzJ2S0hwUV9UQTB0NmlJd01IWTUwM2haZ3VqUGdCVk16QXc1WmFTSGtMd3JhZWZiYnJ2azY0Z294Z0Y5aFBVU2hPS2RPRnFJa0FIcnJ5ZHI5NQ?oc=5",
-      "publisher": "National Institute of Standards and Technology (.gov)",
-      "published_at": "2026-12-02T17:46:44Z",
-      "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-06T07:27:04.595550Z",
-      "categories": [
-        "미국 연방정부"
-      ],
-      "source_ids": [
-        "us-federal"
-      ],
-      "source_names": [
-        "미국 연방기관"
-      ],
-      "kinds": [
-        "공식 기관"
-      ],
-      "allowed_domains": [
-        "commerce.gov",
-        "energy.gov",
-        "federalregister.gov",
-        "nist.gov"
-      ],
-      "ai_status": "translated",
-      "title_ko": "NIST CSF 2.0 반도체 제조 프로필: 개정 초안 - 미국 국립표준기술연구소(.gov)",
-      "summary_ko": "",
-      "key_points_ko": [],
-      "is_semiconductor": true,
-      "display_categories": [
-        "미국 연방정부"
-      ],
-      "summary_basis": "title_only",
-      "body_status": "link_resolution_failed",
-      "ai_processed": true,
-      "hidden": false,
-      "ai_updated_at": "2026-12-05T20:26:36.908244Z"
-    },
-    {
       "id": "0b4427e146faf8e12fbc17f3",
       "title": "IR 8546, Cybersecurity Framework Version 2.0 Semiconductor Manufacturing Profile - NIST Computer Security Resource Center | CSRC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbGR5UjNZTWVhOWRiMXU3bTB6Z1g4RmVPTTJ5M2YzdXNIVnA1MXlBLTRBNXY1NmJGZVlSVkRaRG5QZmNuVHFtT3p6RUl1Q0k?oc=5",
@@ -266,13 +226,53 @@
       "ai_updated_at": "2026-12-05T07:44:53.022595Z"
     },
     {
+      "id": "a7b5b63239bb75e75128ebea",
+      "title": "NIST CSF 2.0 Semiconductor Manufacturing Profile: Revised Draft - National Institute of Standards and Technology (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMERSOVlYSkh5QWxkYnplTHloUDIzbGp3TFlHNXZyWGF5cEI5SnJDbmxZV3pfaWZnYk1uRTVBeTlLYi1QbGI2MHYyb3NKNkV6Q1RhVnpibk1wdXhiVUNEa1B3WUM1cVRDZjZpdDVTNzFVR3lkaEZPX3pjVXZlZHVucUhFdE9jaVQ1ajVhWTZOaENqdVpnX0Q4VXVySkRjTng5QWIyVS1rTlBvNlU?oc=5",
+      "publisher": "National Institute of Standards and Technology (.gov)",
+      "published_at": "2026-12-02T12:00:00Z",
+      "first_seen_at": "2026-12-03T07:08:40.880094Z",
+      "last_seen_at": "2026-12-06T20:27:20.776919Z",
+      "categories": [
+        "미국 연방정부"
+      ],
+      "source_ids": [
+        "us-federal"
+      ],
+      "source_names": [
+        "미국 연방기관"
+      ],
+      "kinds": [
+        "공식 기관"
+      ],
+      "allowed_domains": [
+        "commerce.gov",
+        "energy.gov",
+        "federalregister.gov",
+        "nist.gov"
+      ],
+      "ai_status": "translated",
+      "title_ko": "NIST CSF 2.0 반도체 제조 프로필: 개정 초안 - 미국 국립표준기술연구소(.gov)",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "미국 연방정부"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-05T20:26:36.908244Z"
+    },
+    {
       "id": "f50620f58936c422107b1e26",
       "title": "Addressing Remote Access to Advanced Semiconductors - Federal Register (.gov)",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbEZxeHlkaDJRZ3JxQ3VFbjZKNG1DVjREcW5peEZaZzZrdUhfaHc2ZjZHbnJVb1E5MTFoTmwyR2M0VnhOV3FzUDc2dV9HTDYwZjN1LVBHNlNoWGR2eHVvZ0ZfdUlyU0RNbmZaYlN4THpIdlgzSFFEclg0WW5CY2dXMjFYTlVLR3Z2MXdLT1JBUklNcHYzRWxRSW8yNlgyYjFVdThWZTFWdnNrRmZMUnkwNWlSXzZ6QQ?oc=5",
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-11-19T08:00:00Z",
       "first_seen_at": "2026-11-19T15:41:49.471879Z",
-      "last_seen_at": "2026-12-06T07:27:04.595550Z",
+      "last_seen_at": "2026-12-06T20:27:20.776919Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -312,7 +312,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-11-18T10:41:56Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-06T07:27:04.595550Z",
+      "last_seen_at": "2026-12-06T20:27:20.776919Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -392,7 +392,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-11-13T08:00:00Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-06T07:27:04.595550Z",
+      "last_seen_at": "2026-12-06T20:27:20.776919Z",
       "categories": [
         "미국 연방정부"
       ],
