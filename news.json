@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:27:20.776919Z",
+  "updated_at": "2026-12-07T08:00:41.526767Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -71,7 +71,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T12:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-06T20:27:20.776919Z",
+      "last_seen_at": "2026-12-07T08:00:41.526767Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -112,7 +112,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T21:30:22Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-06T20:27:20.776919Z",
+      "last_seen_at": "2026-12-07T08:00:41.526767Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -232,7 +232,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-02T12:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-06T20:27:20.776919Z",
+      "last_seen_at": "2026-12-07T08:00:41.526767Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -272,7 +272,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-11-19T08:00:00Z",
       "first_seen_at": "2026-11-19T15:41:49.471879Z",
-      "last_seen_at": "2026-12-06T20:27:20.776919Z",
+      "last_seen_at": "2026-12-07T08:00:41.526767Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -312,7 +312,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-11-18T10:41:56Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-06T20:27:20.776919Z",
+      "last_seen_at": "2026-12-07T08:00:41.526767Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -392,7 +392,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-11-13T08:00:00Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-06T20:27:20.776919Z",
+      "last_seen_at": "2026-12-07T08:00:41.526767Z",
       "categories": [
         "미국 연방정부"
       ],
