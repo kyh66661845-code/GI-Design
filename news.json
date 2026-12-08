@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07T08:00:41.526767Z",
+  "updated_at": "2026-12-08T01:56:13.949292Z",
   "topic": "semiconductor",
   "source_results": [
     {
       "id": "us-federal",
       "name": "미국 연방기관",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "id": "texas",
@@ -71,7 +71,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T12:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-07T08:00:41.526767Z",
+      "last_seen_at": "2026-12-08T01:56:13.949292Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -112,7 +112,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T21:30:22Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-07T08:00:41.526767Z",
+      "last_seen_at": "2026-12-08T01:56:13.949292Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -192,7 +192,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T15:38:42Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-05T20:25:32.926751Z",
+      "last_seen_at": "2026-12-08T01:56:13.949292Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -232,7 +232,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-02T12:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-07T08:00:41.526767Z",
+      "last_seen_at": "2026-12-08T01:56:13.949292Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -272,7 +272,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-11-19T08:00:00Z",
       "first_seen_at": "2026-11-19T15:41:49.471879Z",
-      "last_seen_at": "2026-12-07T08:00:41.526767Z",
+      "last_seen_at": "2026-12-08T01:56:13.949292Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -312,7 +312,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-11-18T10:41:56Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-07T08:00:41.526767Z",
+      "last_seen_at": "2026-12-08T01:56:13.949292Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -392,7 +392,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-11-13T08:00:00Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-07T08:00:41.526767Z",
+      "last_seen_at": "2026-12-08T01:56:13.949292Z",
       "categories": [
         "미국 연방정부"
       ],
