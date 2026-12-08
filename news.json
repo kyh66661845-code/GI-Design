@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:56:13.949292Z",
+  "updated_at": "2026-12-08T18:16:16.293651Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -12,7 +12,7 @@
       "id": "texas",
       "name": "텍사스 주지사실",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "id": "georgia",
@@ -29,8 +29,9 @@
     {
       "id": "company-project",
       "name": "반도체 기업 공식 발표",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "count": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Anews.samsung.com+OR+site%3Anews.skhynix.com+OR+site%3Anewsroom.intel.com+OR+site%3Apr.tsmc.com+OR+site%3Ainv"
     },
     {
       "id": "korean-us-en",
@@ -64,6 +65,31 @@
     }
   ],
   "articles": [
+    {
+      "id": "bdf3bffc8a7730c564381b74",
+      "title": "Texas semiconductor innovation fund grant to Texas Tech - Office of the Texas Governor - Office of the Texas Governor (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQlQ4RHlOUzdhOFN4LTY1VDhJb01yeXMyeGZHN0VQdnBhTThJN09IZjVyckJvVHF5bGhlbHhMVXFaM3BkMVZaM0dNOTZzbVhiQ1NzUHR2VDJsX0NjaC1NSVI2cFNudkFXUjdBRVFRcmI0SmFCRkR3WHZoUjZwcGtNb1VESWNQcFZ2em1UWDg2VzRxdHE3akhDVXhMVW8zc3cxWXdfNmxUVld6eUVIX3NMU1hGLUVVdEtNc3JVWUM0VW8xQldQV3RQa0ln?oc=5",
+      "publisher": "Office of the Texas Governor (.gov)",
+      "published_at": "2026-12-08T13:27:36Z",
+      "first_seen_at": "2026-12-08T18:16:16.293651Z",
+      "last_seen_at": "2026-12-08T18:16:16.293651Z",
+      "categories": [
+        "미국 주별"
+      ],
+      "source_ids": [
+        "texas"
+      ],
+      "source_names": [
+        "텍사스 주지사실"
+      ],
+      "kinds": [
+        "공식 기관"
+      ],
+      "allowed_domains": [
+        "gov.texas.gov"
+      ],
+      "ai_status": "error"
+    },
     {
       "id": "49e3330aaee9aaf7d099a963",
       "title": "TSMC Celebrates Continued U.S. Expansion|Taiwan Semiconductor Manufacturing Company Limited - TSMC",
@@ -112,7 +138,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T21:30:22Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-08T01:56:13.949292Z",
+      "last_seen_at": "2026-12-08T18:16:16.293651Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -192,7 +218,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T15:38:42Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-08T01:56:13.949292Z",
+      "last_seen_at": "2026-12-08T18:16:16.293651Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -266,13 +292,41 @@
       "ai_updated_at": "2026-12-05T20:26:36.908244Z"
     },
     {
+      "id": "41bde8713eea06e6e880cfe6",
+      "title": "NIST CSF 2.0 Semiconductor Manufacturing Profile: Revised Draft - NIST (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMERSOVlYSkh5QWxkYnplTHloUDIzbGp3TFlHNXZyWGF5cEI5SnJDbmxZV3pfaWZnYk1uRTVBeTlLYi1QbGI2MHYyb3NKNkV6Q1RhVnpibk1wdXhiVUNEa1B3WUM1cVRDZjZpdDVTNzFVR3lkaEZPX3pjVXZlZHVucUhFdE9jaVQ1ajVhWTZOaENqdVpnX0Q4VXVySkRjTng5QWIyVS1rTlBvNlU?oc=5",
+      "publisher": "NIST (.gov)",
+      "published_at": "2026-12-02T12:00:00Z",
+      "first_seen_at": "2026-12-08T18:16:16.293651Z",
+      "last_seen_at": "2026-12-08T18:16:16.293651Z",
+      "categories": [
+        "미국 연방정부"
+      ],
+      "source_ids": [
+        "us-federal"
+      ],
+      "source_names": [
+        "미국 연방기관"
+      ],
+      "kinds": [
+        "공식 기관"
+      ],
+      "allowed_domains": [
+        "commerce.gov",
+        "energy.gov",
+        "federalregister.gov",
+        "nist.gov"
+      ],
+      "ai_status": "error"
+    },
+    {
       "id": "f50620f58936c422107b1e26",
       "title": "Addressing Remote Access to Advanced Semiconductors - Federal Register (.gov)",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbEZxeHlkaDJRZ3JxQ3VFbjZKNG1DVjREcW5peEZaZzZrdUhfaHc2ZjZHbnJVb1E5MTFoTmwyR2M0VnhOV3FzUDc2dV9HTDYwZjN1LVBHNlNoWGR2eHVvZ0ZfdUlyU0RNbmZaYlN4THpIdlgzSFFEclg0WW5CY2dXMjFYTlVLR3Z2MXdLT1JBUklNcHYzRWxRSW8yNlgyYjFVdThWZTFWdnNrRmZMUnkwNWlSXzZ6QQ?oc=5",
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-11-19T08:00:00Z",
       "first_seen_at": "2026-11-19T15:41:49.471879Z",
-      "last_seen_at": "2026-12-08T01:56:13.949292Z",
+      "last_seen_at": "2026-12-08T18:16:16.293651Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -312,7 +366,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-11-18T10:41:56Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-08T01:56:13.949292Z",
+      "last_seen_at": "2026-12-08T18:16:16.293651Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -392,7 +446,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-11-13T08:00:00Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-08T01:56:13.949292Z",
+      "last_seen_at": "2026-12-08T18:16:16.293651Z",
       "categories": [
         "미국 연방정부"
       ],
