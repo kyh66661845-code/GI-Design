@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:50:13.778338Z",
+  "updated_at": "2026-12-10T14:25:45.903884Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -30,7 +30,7 @@
       "id": "company-project",
       "name": "반도체 기업 공식 발표",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "id": "korean-us-en",
@@ -65,13 +65,42 @@
   ],
   "articles": [
     {
+      "id": "630c6838ff4e101a982378f7",
+      "title": "TSMC November 2026 Revenue Report|Taiwan Semiconductor Manufacturing Company Limited - TSMC",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4WTI2Z2NnRWxSVTQ1ZFNoVTFIbGJLNmwtME9EZ2VjbExCOFYxMklBREJiejIzUVdwUlg1OTNWZy1odWh3ZXgyV2pYbEZtZw?oc=5",
+      "publisher": "TSMC",
+      "published_at": "2026-12-10T05:30:23Z",
+      "first_seen_at": "2026-12-10T14:25:45.903884Z",
+      "last_seen_at": "2026-12-10T14:25:45.903884Z",
+      "categories": [
+        "기업·프로젝트"
+      ],
+      "source_ids": [
+        "company-project"
+      ],
+      "source_names": [
+        "반도체 기업 공식 발표"
+      ],
+      "kinds": [
+        "기업 공식"
+      ],
+      "allowed_domains": [
+        "investors.micron.com",
+        "news.samsung.com",
+        "news.skhynix.com",
+        "newsroom.intel.com",
+        "pr.tsmc.com"
+      ],
+      "ai_status": "error"
+    },
+    {
       "id": "bdf3bffc8a7730c564381b74",
       "title": "Texas semiconductor innovation fund grant to Texas Tech - Office of the Texas Governor - Office of the Texas Governor (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQlQ4RHlOUzdhOFN4LTY1VDhJb01yeXMyeGZHN0VQdnBhTThJN09IZjVyckJvVHF5bGhlbHhMVXFaM3BkMVZaM0dNOTZzbVhiQ1NzUHR2VDJsX0NjaC1NSVI2cFNudkFXUjdBRVFRcmI0SmFCRkR3WHZoUjZwcGtNb1VESWNQcFZ2em1UWDg2VzRxdHE3akhDVXhMVW8zc3cxWXdfNmxUVld6eUVIX3NMU1hGLUVVdEtNc3JVWUM0VW8xQldQV3RQa0ln?oc=5",
       "publisher": "Office of the Texas Governor (.gov)",
       "published_at": "2026-12-08T13:27:36Z",
       "first_seen_at": "2026-12-08T18:16:16.293651Z",
-      "last_seen_at": "2026-12-09T20:50:13.778338Z",
+      "last_seen_at": "2026-12-10T14:25:45.903884Z",
       "categories": [
         "미국 주별"
       ],
@@ -108,7 +137,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T12:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-09T20:50:13.778338Z",
+      "last_seen_at": "2026-12-10T14:25:45.903884Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -149,7 +178,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T21:30:22Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-09T20:50:13.778338Z",
+      "last_seen_at": "2026-12-10T14:25:45.903884Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -309,7 +338,7 @@
       "publisher": "NIST (.gov)",
       "published_at": "2026-12-02T12:00:00Z",
       "first_seen_at": "2026-12-08T18:16:16.293651Z",
-      "last_seen_at": "2026-12-09T20:50:13.778338Z",
+      "last_seen_at": "2026-12-10T14:25:45.903884Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -337,7 +366,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-11-19T08:00:00Z",
       "first_seen_at": "2026-11-19T15:41:49.471879Z",
-      "last_seen_at": "2026-12-09T20:50:13.778338Z",
+      "last_seen_at": "2026-12-10T14:25:45.903884Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -377,7 +406,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-11-18T10:41:56Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-09T20:50:13.778338Z",
+      "last_seen_at": "2026-12-10T14:25:45.903884Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -457,7 +486,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-11-13T08:00:00Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-09T20:50:13.778338Z",
+      "last_seen_at": "2026-12-10T14:25:45.903884Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -489,88 +518,6 @@
       "ai_processed": true,
       "hidden": false,
       "ai_updated_at": "2026-11-22T19:35:05.518817Z"
-    },
-    {
-      "id": "90eca3602b591d46205bea7a",
-      "title": "TSMC Board of Directors Meeting Resolutions|Taiwan Semiconductor Manufacturing Company Limited - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QbV9mZXNmYXYzY0ppbGZWWFdZd01ZQklKOHdJTHJjZFhBNy1ScEYwMjRiZ1lzWS01NU9mNjVjeHNGTnhMUDh1aG9ONWZadw?oc=5",
-      "publisher": "TSMC",
-      "published_at": "2026-11-10T12:00:00Z",
-      "first_seen_at": "2026-11-18T19:14:58.201754Z",
-      "last_seen_at": "2026-11-19T15:41:49.471879Z",
-      "categories": [
-        "기업·프로젝트"
-      ],
-      "source_ids": [
-        "company-project"
-      ],
-      "source_names": [
-        "반도체 기업 공식 발표"
-      ],
-      "kinds": [
-        "기업 공식"
-      ],
-      "allowed_domains": [
-        "investors.micron.com",
-        "news.samsung.com",
-        "news.skhynix.com",
-        "newsroom.intel.com",
-        "pr.tsmc.com"
-      ],
-      "ai_status": "translated",
-      "title_ko": "TSMC 이사회 결의안",
-      "summary_ko": "",
-      "key_points_ko": [],
-      "is_semiconductor": true,
-      "display_categories": [
-        "기업·프로젝트"
-      ],
-      "summary_basis": "title_only",
-      "body_status": "link_resolution_failed",
-      "ai_processed": true,
-      "hidden": false,
-      "ai_updated_at": "2026-11-21T00:01:03.559014Z"
-    },
-    {
-      "id": "4af7d19d024d704dfd2dc0e7",
-      "title": "TSMC October 2026 Revenue Report|Taiwan Semiconductor Manufacturing Company Limited - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QNDNGRHV6Z0ZJVk9Fd2lYNlNOTDZCSGViTEdoZm80X1ZTZU5nQm5rRUFYbjZvV3RYNU4yUXp3V3pKOV9aU1lTRGdvcTk2Zw?oc=5",
-      "publisher": "TSMC",
-      "published_at": "2026-11-10T08:00:00Z",
-      "first_seen_at": "2026-11-18T19:21:54.490995Z",
-      "last_seen_at": "2026-11-18T19:21:54.490995Z",
-      "categories": [
-        "기업·프로젝트"
-      ],
-      "source_ids": [
-        "company-project"
-      ],
-      "source_names": [
-        "반도체 기업 공식 발표"
-      ],
-      "kinds": [
-        "기업 공식"
-      ],
-      "allowed_domains": [
-        "investors.micron.com",
-        "news.samsung.com",
-        "news.skhynix.com",
-        "newsroom.intel.com",
-        "pr.tsmc.com"
-      ],
-      "ai_status": "translated",
-      "title_ko": "TSMC 2026년 10월 매출 보고서 | TSMC",
-      "summary_ko": "",
-      "key_points_ko": [],
-      "is_semiconductor": true,
-      "display_categories": [
-        "기업·프로젝트"
-      ],
-      "summary_basis": "title_only",
-      "body_status": "link_resolution_failed",
-      "ai_processed": true,
-      "hidden": false,
-      "ai_updated_at": "2026-11-21T00:01:10.368112Z"
     }
   ],
   "ai_model": "gemini-3.8-flash"
