@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:51:05.123077Z",
+  "updated_at": "2026-12-12T22:04:19.696179Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -12,7 +12,7 @@
       "id": "texas",
       "name": "텍사스 주지사실",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "id": "georgia",
@@ -65,13 +65,50 @@
   ],
   "articles": [
     {
+      "id": "bdf3bffc8a7730c564381b74",
+      "title": "Texas semiconductor innovation fund grant to Texas Tech - Office of the Texas Governor - Office of the Texas Governor (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQlQ4RHlOUzdhOFN4LTY1VDhJb01yeXMyeGZHN0VQdnBhTThJN09IZjVyckJvVHF5bGhlbHhMVXFaM3BkMVZaM0dNOTZzbVhiQ1NzUHR2VDJsX0NjaC1NSVI2cFNudkFXUjdBRVFRcmI0SmFCRkR3WHZoUjZwcGtNb1VESWNQcFZ2em1UWDg2VzRxdHE3akhDVXhMVW8zc3cxWXdfNmxUVld6eUVIX3NMU1hGLUVVdEtNc3JVWUM0VW8xQldQV3RQa0ln?oc=5",
+      "publisher": "Office of the Texas Governor (.gov)",
+      "published_at": "2026-12-12T10:35:51Z",
+      "first_seen_at": "2026-12-08T18:16:16.293651Z",
+      "last_seen_at": "2026-12-12T22:04:19.696179Z",
+      "categories": [
+        "미국 주별"
+      ],
+      "source_ids": [
+        "texas"
+      ],
+      "source_names": [
+        "텍사스 주지사실"
+      ],
+      "kinds": [
+        "공식 기관"
+      ],
+      "allowed_domains": [
+        "gov.texas.gov"
+      ],
+      "ai_status": "translated",
+      "title_ko": "텍사스 주지사실, 텍사스 테크에 텍사스 반도체 혁신 펀드 보조금 지원 발표",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "미국 주별"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-09T03:48:19.505680Z"
+    },
+    {
       "id": "884f056a25cb17d04fd1fe3f",
       "title": "Public Inspection: Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies - Federal Register (.gov)",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcU5Danl2S1dVaGRBYk9GRXVlVG9ERW5VMnlPd1FLbEtMZUEwQThSZVZTYzI1dGdvYU9WbDNMd2stTVZtTzFLNC1qbWE1a2NESUVsYS1ZRmg5Mml2RmYxcUVQOGctbjBmUV9NVXJqcnRTVHItSHgwUTU2dkUyYndKOVdtSTlBdGVuUTc4RlFFdWRXQXdoaE82dVVRX3hNT1ljTlMzSnAzRmlqNHlLcVZVSkdqaEY4Y1RDdUZLQ05fTXBqbTJCeUFZbG1LS3QyM0J4VTZ6bTUzdXRheUcwMk1F?oc=5",
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-12-11T20:12:10Z",
       "first_seen_at": "2026-12-12T05:51:05.123077Z",
-      "last_seen_at": "2026-12-12T05:51:05.123077Z",
+      "last_seen_at": "2026-12-12T22:04:19.696179Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -111,7 +148,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-10T05:30:23Z",
       "first_seen_at": "2026-12-10T14:25:45.903884Z",
-      "last_seen_at": "2026-12-12T05:51:05.123077Z",
+      "last_seen_at": "2026-12-12T22:04:19.696179Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -146,50 +183,13 @@
       "ai_updated_at": "2026-12-12T05:52:05.498358Z"
     },
     {
-      "id": "bdf3bffc8a7730c564381b74",
-      "title": "Texas semiconductor innovation fund grant to Texas Tech - Office of the Texas Governor - Office of the Texas Governor (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQlQ4RHlOUzdhOFN4LTY1VDhJb01yeXMyeGZHN0VQdnBhTThJN09IZjVyckJvVHF5bGhlbHhMVXFaM3BkMVZaM0dNOTZzbVhiQ1NzUHR2VDJsX0NjaC1NSVI2cFNudkFXUjdBRVFRcmI0SmFCRkR3WHZoUjZwcGtNb1VESWNQcFZ2em1UWDg2VzRxdHE3akhDVXhMVW8zc3cxWXdfNmxUVld6eUVIX3NMU1hGLUVVdEtNc3JVWUM0VW8xQldQV3RQa0ln?oc=5",
-      "publisher": "Office of the Texas Governor (.gov)",
-      "published_at": "2026-12-08T13:27:36Z",
-      "first_seen_at": "2026-12-08T18:16:16.293651Z",
-      "last_seen_at": "2026-12-12T05:51:05.123077Z",
-      "categories": [
-        "미국 주별"
-      ],
-      "source_ids": [
-        "texas"
-      ],
-      "source_names": [
-        "텍사스 주지사실"
-      ],
-      "kinds": [
-        "공식 기관"
-      ],
-      "allowed_domains": [
-        "gov.texas.gov"
-      ],
-      "ai_status": "translated",
-      "title_ko": "텍사스 주지사실, 텍사스 테크에 텍사스 반도체 혁신 펀드 보조금 지원 발표",
-      "summary_ko": "",
-      "key_points_ko": [],
-      "is_semiconductor": true,
-      "display_categories": [
-        "미국 주별"
-      ],
-      "summary_basis": "title_only",
-      "body_status": "link_resolution_failed",
-      "ai_processed": true,
-      "hidden": false,
-      "ai_updated_at": "2026-12-09T03:48:19.505680Z"
-    },
-    {
       "id": "49e3330aaee9aaf7d099a963",
       "title": "TSMC Celebrates Continued U.S. Expansion|Taiwan Semiconductor Manufacturing Company Limited - TSMC",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tY3FkU01BZFVUSElLcmc5NXRMaU9QMFpCTVU5YU5fdGlJbGFoV1QyVkFjMGVFa1RWdldNQ1VfdmRyWDZ5YTVYNmJKNVJ6dw?oc=5",
       "publisher": "TSMC",
       "published_at": "2026-12-04T12:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-12T05:51:05.123077Z",
+      "last_seen_at": "2026-12-12T22:04:19.696179Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -267,7 +267,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T21:30:22Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-12T05:51:05.123077Z",
+      "last_seen_at": "2026-12-12T22:04:19.696179Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -427,7 +427,7 @@
       "publisher": "NIST (.gov)",
       "published_at": "2026-12-02T12:00:00Z",
       "first_seen_at": "2026-12-08T18:16:16.293651Z",
-      "last_seen_at": "2026-12-12T05:51:05.123077Z",
+      "last_seen_at": "2026-12-12T22:04:19.696179Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -467,7 +467,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-11-19T08:00:00Z",
       "first_seen_at": "2026-11-19T15:41:49.471879Z",
-      "last_seen_at": "2026-12-12T05:51:05.123077Z",
+      "last_seen_at": "2026-12-12T22:04:19.696179Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -587,7 +587,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-11-13T08:00:00Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-12T05:51:05.123077Z",
+      "last_seen_at": "2026-12-12T22:04:19.696179Z",
       "categories": [
         "미국 연방정부"
       ],
