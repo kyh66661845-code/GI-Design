@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:13:16.447163Z",
+  "updated_at": "2026-12-12T05:51:05.123077Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -12,7 +12,7 @@
       "id": "texas",
       "name": "텍사스 주지사실",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "id": "georgia",
@@ -65,13 +65,53 @@
   ],
   "articles": [
     {
+      "id": "884f056a25cb17d04fd1fe3f",
+      "title": "Public Inspection: Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies - Federal Register (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcU5Danl2S1dVaGRBYk9GRXVlVG9ERW5VMnlPd1FLbEtMZUEwQThSZVZTYzI1dGdvYU9WbDNMd2stTVZtTzFLNC1qbWE1a2NESUVsYS1ZRmg5Mml2RmYxcUVQOGctbjBmUV9NVXJqcnRTVHItSHgwUTU2dkUyYndKOVdtSTlBdGVuUTc4RlFFdWRXQXdoaE82dVVRX3hNT1ljTlMzSnAzRmlqNHlLcVZVSkdqaEY4Y1RDdUZLQ05fTXBqbTJCeUFZbG1LS3QyM0J4VTZ6bTUzdXRheUcwMk1F?oc=5",
+      "publisher": "Federal Register (.gov)",
+      "published_at": "2026-12-11T20:12:10Z",
+      "first_seen_at": "2026-12-12T05:51:05.123077Z",
+      "last_seen_at": "2026-12-12T05:51:05.123077Z",
+      "categories": [
+        "미국 연방정부"
+      ],
+      "source_ids": [
+        "us-federal"
+      ],
+      "source_names": [
+        "미국 연방기관"
+      ],
+      "kinds": [
+        "공식 기관"
+      ],
+      "allowed_domains": [
+        "commerce.gov",
+        "energy.gov",
+        "federalregister.gov",
+        "nist.gov"
+      ],
+      "title_ko": "공개 공람: 핵심 양자 및 반도체 기술에 대한 특정 통제 조치 시행 - 연방관보 (.gov)",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "미국 연방정부"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "ai_status": "translated",
+      "hidden": false,
+      "ai_updated_at": "2026-12-12T05:51:44.777805Z"
+    },
+    {
       "id": "630c6838ff4e101a982378f7",
       "title": "TSMC November 2026 Revenue Report|Taiwan Semiconductor Manufacturing Company Limited - TSMC",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4WTI2Z2NnRWxSVTQ1ZFNoVTFIbGJLNmwtME9EZ2VjbExCOFYxMklBREJiejIzUVdwUlg1OTNWZy1odWh3ZXgyV2pYbEZtZw?oc=5",
       "publisher": "TSMC",
       "published_at": "2026-12-10T05:30:23Z",
       "first_seen_at": "2026-12-10T14:25:45.903884Z",
-      "last_seen_at": "2026-12-11T09:13:16.447163Z",
+      "last_seen_at": "2026-12-12T05:51:05.123077Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -91,7 +131,19 @@
         "newsroom.intel.com",
         "pr.tsmc.com"
       ],
-      "ai_status": "error"
+      "ai_status": "translated",
+      "title_ko": "TSMC 2026년 11월 매출 실적 보고서 | TSMC(Taiwan Semiconductor Manufacturing Company Limited)",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "기업·프로젝트"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-12T05:52:05.498358Z"
     },
     {
       "id": "bdf3bffc8a7730c564381b74",
@@ -100,7 +152,7 @@
       "publisher": "Office of the Texas Governor (.gov)",
       "published_at": "2026-12-08T13:27:36Z",
       "first_seen_at": "2026-12-08T18:16:16.293651Z",
-      "last_seen_at": "2026-12-11T09:13:16.447163Z",
+      "last_seen_at": "2026-12-12T05:51:05.123077Z",
       "categories": [
         "미국 주별"
       ],
@@ -137,7 +189,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T12:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-11T09:13:16.447163Z",
+      "last_seen_at": "2026-12-12T05:51:05.123077Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -172,13 +224,50 @@
       "ai_updated_at": "2026-12-05T20:26:31.580970Z"
     },
     {
+      "id": "4649944fba65c2644013fe51",
+      "title": "Governor Abbott Announces Texas Semiconductor Innovation Fund Grant To Quantum Global Technologies - Office of the Texas Governor (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdWRDWE5aUUJwb05uT0VnMy1UbWFOMVBXSTNjeTJrUy10OExpTTBvZHdBYi1NbDJUM1lnVExHdXpTVzdpNnIwWWt5ZzcwTkFSd0NZcmlIWVMxNlRjMlluZkZXM3RGUFNsRXlVVWxXaHpMWmdjVlpBLVF0aTc4amJTNnVLWnVNcG82bjJ3MXpRUnV1a09hMGJmZWF2d3ZLRWYtb1EwNFRGV1RBTXliUDFGYmNHdVBRdU9SUkpnSnpEbUpzaHNlNzVzVFdyQ0h4QQ?oc=5",
+      "publisher": "Office of the Texas Governor (.gov)",
+      "published_at": "2026-12-04T06:11:19Z",
+      "first_seen_at": "2026-12-12T05:51:05.123077Z",
+      "last_seen_at": "2026-12-12T05:51:05.123077Z",
+      "categories": [
+        "미국 주별"
+      ],
+      "source_ids": [
+        "texas"
+      ],
+      "source_names": [
+        "텍사스 주지사실"
+      ],
+      "kinds": [
+        "공식 기관"
+      ],
+      "allowed_domains": [
+        "gov.texas.gov"
+      ],
+      "title_ko": "애벗 주지사, 퀀텀 글로벌 테크놀로지스에 텍사스 반도체 혁신 펀드 보조금 지원 발표",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "미국 주별"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "ai_status": "translated",
+      "hidden": false,
+      "ai_updated_at": "2026-12-12T05:52:23.144492Z"
+    },
+    {
       "id": "f5142711b70477d19923faee",
       "title": "DOE’s Office of Critical Minerals and Energy Innovation and Industry Partners Launch $20.8 Million in PowerAmerica Projects To Strengthen U.S. Manufacturing and Semiconductor Innovation - Department of Energy (.gov)",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRUl4RGMxRG1VTXB3MG56TDgxcmtfWFZtS2lLWEROWWRSRTBkWXZBQ3VVeWl3bzZFbHNiRmpfMWI3cndMa2RfVXo5ZkFLOGdwTHgtZFkweWpFR3gzQmUzWGVrZTBYS2ZWZ290NHhCQTlRcGlwX0lxYlRZNWljaGk5SzhaSkFwblhWcGk4ZWhEQ01vR0plSGtxUnZOaGVnR29DLU1YLTNPSjdGSVk5eVY1R2Y2bExpVU14Y2JKeFRR?oc=5",
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T21:30:22Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-11T09:13:16.447163Z",
+      "last_seen_at": "2026-12-12T05:51:05.123077Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -338,7 +427,7 @@
       "publisher": "NIST (.gov)",
       "published_at": "2026-12-02T12:00:00Z",
       "first_seen_at": "2026-12-08T18:16:16.293651Z",
-      "last_seen_at": "2026-12-10T14:25:45.903884Z",
+      "last_seen_at": "2026-12-12T05:51:05.123077Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -357,7 +446,19 @@
         "federalregister.gov",
         "nist.gov"
       ],
-      "ai_status": "error"
+      "ai_status": "translated",
+      "title_ko": "NIST CSF 2.0 반도체 제조 프로파일: 개정 초안 - NIST (.gov)",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "미국 연방정부"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-12T05:52:41.747235Z"
     },
     {
       "id": "f50620f58936c422107b1e26",
@@ -366,7 +467,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-11-19T08:00:00Z",
       "first_seen_at": "2026-11-19T15:41:49.471879Z",
-      "last_seen_at": "2026-12-11T09:13:16.447163Z",
+      "last_seen_at": "2026-12-12T05:51:05.123077Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -486,7 +587,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-11-13T08:00:00Z",
       "first_seen_at": "2026-11-18T19:13:51.125206Z",
-      "last_seen_at": "2026-12-11T09:13:16.447163Z",
+      "last_seen_at": "2026-12-12T05:51:05.123077Z",
       "categories": [
         "미국 연방정부"
       ],
