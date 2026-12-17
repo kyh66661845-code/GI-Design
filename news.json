@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:56:51.917009Z",
+  "updated_at": "2026-12-17T22:00:33.014928Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -30,7 +30,7 @@
       "id": "company-project",
       "name": "반도체 기업 공식 발표",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "id": "korean-us-en",
@@ -65,13 +65,90 @@
   ],
   "articles": [
     {
+      "id": "ea7a85a8bb07d2d55c25b4c3",
+      "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas - TSMC",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81dGMzcHkwTnZHX2w0SzlOUV9vRVprMHpINlJiRGNlQkthZDlKZFVsYjZUdHRXZDJUbkhqdWZDczY0OVFvR0JMNXFISjRPZw?oc=5",
+      "publisher": "TSMC",
+      "published_at": "2026-12-17T12:00:00Z",
+      "first_seen_at": "2026-12-17T00:00:34.163351Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
+      "categories": [
+        "기업·프로젝트"
+      ],
+      "source_ids": [
+        "company-project"
+      ],
+      "source_names": [
+        "반도체 기업 공식 발표"
+      ],
+      "kinds": [
+        "기업 공식"
+      ],
+      "allowed_domains": [
+        "investors.micron.com",
+        "news.samsung.com",
+        "news.skhynix.com",
+        "newsroom.intel.com",
+        "pr.tsmc.com"
+      ],
+      "ai_status": "translated",
+      "title_ko": "TSMC, 텍사스에 첨단 반도체 팹 건설 및 운영 계획 발표 - TSMC",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "기업·프로젝트"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-17T22:00:52.513264Z"
+    },
+    {
+      "id": "896e0e81a747e5db0f12abe7",
+      "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026 - SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRmg2WUdBV3ZscmJubFZKbnFCdDZ6NTIyR3NnLWYyQjZNT2pMclVUQWVTMVlSM2lVZTQzWFl2TEszX3lhdjFiLWE1Y1VRVHlDaEtveEc3QzBaaGZnV1E0?oc=5",
+      "publisher": "SK hynix",
+      "published_at": "2026-12-17T08:01:29Z",
+      "first_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
+      "categories": [
+        "한국 기업의 미국 진출"
+      ],
+      "source_ids": [
+        "korean-us-en"
+      ],
+      "source_names": [
+        "한국 기업의 미국 반도체 사업 — 영문"
+      ],
+      "kinds": [
+        "기업 공식"
+      ],
+      "allowed_domains": [
+        "news.samsung.com",
+        "news.skhynix.com"
+      ],
+      "ai_status": "translated",
+      "title_ko": "서로 다른 AI 서비스에는 서로 다른 '최적 메모리' 솔루션이 필요: SK하이닉스, IEDM 2026에서 디바이스와 AI 시스템을 연결하는 차세대 HBM STCO 플랫폼 공개 - SK하이닉스",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": true,
+      "ai_updated_at": "2026-12-17T22:00:58.034675Z"
+    },
+    {
       "id": "a91680eef71162e406fbe170",
       "title": "AOS 3D DRAM - SK hynix",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pNnJvV3kyRlBzN05ORTlldFpBU0pldm1UTmZUZXI4UjI1RnREZjNaOG9GbDBIRGdNOFNORTZMd0w1OHFGSi1ZZlpJbUE0UEVZRHRSVzRvNA?oc=5",
       "publisher": "SK hynix",
       "published_at": "2026-12-17T05:56:05Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -94,62 +171,19 @@
         "newsroom.intel.com",
         "pr.tsmc.com"
       ],
-      "ai_status": "error"
-    },
-    {
-      "id": "896e0e81a747e5db0f12abe7",
-      "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026 - SK hynix",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRmg2WUdBV3ZscmJubFZKbnFCdDZ6NTIyR3NnLWYyQjZNT2pMclVUQWVTMVlSM2lVZTQzWFl2TEszX3lhdjFiLWE1Y1VRVHlDaEtveEc3QzBaaGZnV1E0?oc=5",
-      "publisher": "SK hynix",
-      "published_at": "2026-12-17T05:56:05Z",
-      "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
-      "categories": [
-        "한국 기업의 미국 진출"
-      ],
-      "source_ids": [
-        "korean-us-en"
-      ],
-      "source_names": [
-        "한국 기업의 미국 반도체 사업 — 영문"
-      ],
-      "kinds": [
-        "기업 공식"
-      ],
-      "allowed_domains": [
-        "news.samsung.com",
-        "news.skhynix.com"
-      ],
-      "ai_status": "error"
-    },
-    {
-      "id": "ea7a85a8bb07d2d55c25b4c3",
-      "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPU09lMnZOTGY1VkdNdVFCZGRvZmQyZzNqRHVicGZ5akpXcTRKbi1MMTNTN3pXQ2VPa0xuVDV6N05neVVXTmQ4RnJ2R0pzX041UnBLVFh6VUlyM21uZXpaWUMxRTNJZXZkcEcwYzdBNEsxeHNqTmhCM0VxVmlUYmFUNHdJdE1iOXRfNm9JU0FBMzRTdmNTb251clRjNWhSRUJUVUF1M0hVT2FhUDhmUU9udndPYVNNNTBxNEtJakhpWDk4Rkd1WlRYTlVGdXdZMHNKd3RLSGlvZVZRTDk5OS0xV3dGd0xCODFyTngzZ041aGs1Q3JacEFlazA2dkxCNVdtVmxKeXVnMDN2ODJUaUh4ZGY4UzZSWUNiU2JuNmIwYmFTcW03NnJSU2RUZVhWb3psSTRoOWREX3c4RF9wVGZhbDZn?oc=5",
-      "publisher": "TSMC",
-      "published_at": "2026-12-17T02:33:33Z",
-      "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
-      "categories": [
+      "ai_status": "translated",
+      "title_ko": "AOS 3D DRAM - SK하이닉스",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
         "기업·프로젝트"
       ],
-      "source_ids": [
-        "company-project"
-      ],
-      "source_names": [
-        "반도체 기업 공식 발표"
-      ],
-      "kinds": [
-        "기업 공식"
-      ],
-      "allowed_domains": [
-        "investors.micron.com",
-        "news.samsung.com",
-        "news.skhynix.com",
-        "newsroom.intel.com",
-        "pr.tsmc.com"
-      ],
-      "ai_status": "error"
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-17T22:01:04.645416Z"
     },
     {
       "id": "ee20dbf23d52cc106afd8102",
@@ -158,7 +192,7 @@
       "publisher": "commerce.gov",
       "published_at": "2026-12-16T15:48:11Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -198,7 +232,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-12-15T09:05:40Z",
       "first_seen_at": "2026-12-16T05:54:58.053852Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -238,7 +272,7 @@
       "publisher": "Office of the Texas Governor (.gov)",
       "published_at": "2026-12-15T06:42:39Z",
       "first_seen_at": "2026-12-08T18:16:16.293651Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
       "categories": [
         "미국 주별"
       ],
@@ -275,7 +309,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-15T06:03:15Z",
       "first_seen_at": "2026-12-15T10:02:26.918320Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -356,7 +390,7 @@
       "publisher": "Office of the Texas Governor (.gov)",
       "published_at": "2026-12-14T03:41:30Z",
       "first_seen_at": "2026-12-12T05:51:05.123077Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
       "categories": [
         "미국 주별"
       ],
@@ -393,7 +427,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-10T05:30:23Z",
       "first_seen_at": "2026-12-10T14:25:45.903884Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -434,7 +468,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T08:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -555,7 +589,7 @@
       "publisher": "NIST (.gov)",
       "published_at": "2026-12-02T12:00:00Z",
       "first_seen_at": "2026-12-08T18:16:16.293651Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -595,7 +629,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -635,7 +669,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -675,7 +709,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-11-19T08:00:00Z",
       "first_seen_at": "2026-11-19T15:41:49.471879Z",
-      "last_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2026-12-17T22:00:33.014928Z",
       "categories": [
         "미국 연방정부"
       ],
