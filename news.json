@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:38:07.394946Z",
+  "updated_at": "2026-12-18T21:55:34.943256Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -30,7 +30,7 @@
       "id": "company-project",
       "name": "반도체 기업 공식 발표",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "id": "korean-us-en",
@@ -71,7 +71,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-17T12:00:00Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -112,7 +112,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-17T08:01:29Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "한국 기업의 미국 진출"
       ],
@@ -148,7 +148,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-17T05:56:05Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -192,7 +192,7 @@
       "publisher": "commerce.gov",
       "published_at": "2026-12-16T15:48:11Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -232,7 +232,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-12-15T08:00:00Z",
       "first_seen_at": "2026-12-16T05:54:58.053852Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -309,7 +309,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-15T06:03:15Z",
       "first_seen_at": "2026-12-15T10:02:26.918320Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -427,7 +427,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-14T03:41:30Z",
       "first_seen_at": "2026-12-18T05:15:08.560267Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "미국 주별"
       ],
@@ -464,7 +464,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-10T05:30:23Z",
       "first_seen_at": "2026-12-10T14:25:45.903884Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -505,7 +505,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T08:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -626,7 +626,7 @@
       "publisher": "NIST (.gov)",
       "published_at": "2026-12-02T12:00:00Z",
       "first_seen_at": "2026-12-08T18:16:16.293651Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -666,7 +666,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -706,7 +706,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -746,7 +746,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-11-19T08:00:00Z",
       "first_seen_at": "2026-11-19T15:41:49.471879Z",
-      "last_seen_at": "2026-12-18T12:38:07.394946Z",
+      "last_seen_at": "2026-12-18T21:55:34.943256Z",
       "categories": [
         "미국 연방정부"
       ],
