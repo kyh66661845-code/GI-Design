@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:55:56.138275Z",
+  "updated_at": "2026-12-23T13:41:25.393816Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -30,7 +30,7 @@
       "id": "company-project",
       "name": "반도체 기업 공식 발표",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "id": "korean-us-en",
@@ -71,7 +71,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-22T18:59:13Z",
       "first_seen_at": "2026-12-22T23:00:27.440672Z",
-      "last_seen_at": "2026-12-23T05:55:56.138275Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
       "categories": [
         "미국 주별"
       ],
@@ -87,7 +87,19 @@
       "allowed_domains": [
         "gov.texas.gov"
       ],
-      "ai_status": "error"
+      "ai_status": "translated",
+      "title_ko": "애벗 주지사, 테슬라에 텍사스 반도체 혁신 펀드 지원금 수여 발표 - 텍사스 주지사실 (.gov)",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "미국 주별"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-23T13:41:59.475155Z"
     },
     {
       "id": "07b5c58e252095f5d0dacb45",
@@ -133,7 +145,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-18T18:39:49Z",
       "first_seen_at": "2026-12-18T05:15:08.560267Z",
-      "last_seen_at": "2026-12-23T05:55:56.138275Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
       "categories": [
         "미국 주별"
       ],
@@ -170,7 +182,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-17T08:01:29Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-23T05:55:56.138275Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
       "categories": [
         "한국 기업의 미국 진출"
       ],
@@ -206,7 +218,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-17T08:00:00Z",
       "first_seen_at": "2026-12-21T15:05:50.837885Z",
-      "last_seen_at": "2026-12-23T05:55:56.138275Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
       "categories": [
         "한국 기업의 미국 진출"
       ],
@@ -242,7 +254,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-17T05:56:05Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-23T05:55:56.138275Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -286,7 +298,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-17T02:33:33Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-23T05:55:56.138275Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -327,7 +339,7 @@
       "publisher": "commerce.gov",
       "published_at": "2026-12-16T15:48:11Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-23T05:55:56.138275Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -367,7 +379,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-12-15T08:00:00Z",
       "first_seen_at": "2026-12-16T05:54:58.053852Z",
-      "last_seen_at": "2026-12-23T05:55:56.138275Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -444,7 +456,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-15T06:03:15Z",
       "first_seen_at": "2026-12-15T10:02:26.918320Z",
-      "last_seen_at": "2026-12-23T05:55:56.138275Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -638,46 +650,6 @@
       "ai_updated_at": "2026-12-05T20:26:31.580970Z"
     },
     {
-      "id": "a7b5b63239bb75e75128ebea",
-      "title": "NIST CSF 2.0 Semiconductor Manufacturing Profile: Revised Draft - National Institute of Standards and Technology (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMERSOVlYSkh5QWxkYnplTHloUDIzbGp3TFlHNXZyWGF5cEI5SnJDbmxZV3pfaWZnYk1uRTVBeTlLYi1QbGI2MHYyb3NKNkV6Q1RhVnpibk1wdXhiVUNEa1B3WUM1cVRDZjZpdDVTNzFVR3lkaEZPX3pjVXZlZHVucUhFdE9jaVQ1ajVhWTZOaENqdVpnX0Q4VXVySkRjTng5QWIyVS1rTlBvNlU?oc=5",
-      "publisher": "National Institute of Standards and Technology (.gov)",
-      "published_at": "2026-12-02T12:00:00Z",
-      "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-08T01:56:13.949292Z",
-      "categories": [
-        "미국 연방정부"
-      ],
-      "source_ids": [
-        "us-federal"
-      ],
-      "source_names": [
-        "미국 연방기관"
-      ],
-      "kinds": [
-        "공식 기관"
-      ],
-      "allowed_domains": [
-        "commerce.gov",
-        "energy.gov",
-        "federalregister.gov",
-        "nist.gov"
-      ],
-      "ai_status": "translated",
-      "title_ko": "NIST CSF 2.0 반도체 제조 프로필: 개정 초안 - 미국 국립표준기술연구소(.gov)",
-      "summary_ko": "",
-      "key_points_ko": [],
-      "is_semiconductor": true,
-      "display_categories": [
-        "미국 연방정부"
-      ],
-      "summary_basis": "title_only",
-      "body_status": "link_resolution_failed",
-      "ai_processed": true,
-      "hidden": false,
-      "ai_updated_at": "2026-12-05T20:26:36.908244Z"
-    },
-    {
       "id": "41bde8713eea06e6e880cfe6",
       "title": "NIST CSF 2.0 Semiconductor Manufacturing Profile: Revised Draft - NIST (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMERSOVlYSkh5QWxkYnplTHloUDIzbGp3TFlHNXZyWGF5cEI5SnJDbmxZV3pfaWZnYk1uRTVBeTlLYi1QbGI2MHYyb3NKNkV6Q1RhVnpibk1wdXhiVUNEa1B3WUM1cVRDZjZpdDVTNzFVR3lkaEZPX3pjVXZlZHVucUhFdE9jaVQ1ajVhWTZOaENqdVpnX0Q4VXVySkRjTng5QWIyVS1rTlBvNlU?oc=5",
@@ -718,13 +690,53 @@
       "ai_updated_at": "2026-12-12T05:52:41.747235Z"
     },
     {
+      "id": "a7b5b63239bb75e75128ebea",
+      "title": "NIST CSF 2.0 Semiconductor Manufacturing Profile: Revised Draft - National Institute of Standards and Technology (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWlVXN1RRWWRJbzdGZmktWW45WkFma1lEcTNkekU5YU56c2RlWWV3amF0d2dPVXB0bmMxWWVBeEtUODk1Z19VSTZ6U2c0VHljNk5EZzJ2S0hwUV9UQTB0NmlJd01IWTUwM2haZ3VqUGdCVk16QXc1WmFTSGtMd3JhZWZiYnJ2azY0Z294Z0Y5aFBVU2hPS2RPRnFJa0FIcnJ5ZHI5NQ?oc=5",
+      "publisher": "National Institute of Standards and Technology (.gov)",
+      "published_at": "2026-12-02T08:00:00Z",
+      "first_seen_at": "2026-12-03T07:08:40.880094Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
+      "categories": [
+        "미국 연방정부"
+      ],
+      "source_ids": [
+        "us-federal"
+      ],
+      "source_names": [
+        "미국 연방기관"
+      ],
+      "kinds": [
+        "공식 기관"
+      ],
+      "allowed_domains": [
+        "commerce.gov",
+        "energy.gov",
+        "federalregister.gov",
+        "nist.gov"
+      ],
+      "ai_status": "translated",
+      "title_ko": "NIST CSF 2.0 반도체 제조 프로필: 개정 초안 - 미국 국립표준기술연구소(.gov)",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "미국 연방정부"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-05T20:26:36.908244Z"
+    },
+    {
       "id": "0b4427e146faf8e12fbc17f3",
       "title": "IR 8546, Cybersecurity Framework Version 2.0 Semiconductor Manufacturing Profile - NIST Computer Security Resource Center | CSRC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbGR5UjNZTWVhOWRiMXU3bTB6Z1g4RmVPTTJ5M2YzdXNIVnA1MXlBLTRBNXY1NmJGZVlSVkRaRG5QZmNuVHFtT3p6RUl1Q0k?oc=5",
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-23T05:55:56.138275Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -764,7 +776,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-23T05:55:56.138275Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -804,7 +816,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-23T05:55:56.138275Z",
+      "last_seen_at": "2026-12-23T13:41:25.393816Z",
       "categories": [
         "미국 연방정부"
       ],
