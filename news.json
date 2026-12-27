@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:38:40.248208Z",
+  "updated_at": "2026-12-27T13:08:39.719511Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -12,7 +12,7 @@
       "id": "texas",
       "name": "텍사스 주지사실",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "id": "georgia",
@@ -36,7 +36,7 @@
       "id": "korean-us-en",
       "name": "한국 기업의 미국 반도체 사업 — 영문",
       "status": "ok",
-      "count": 9
+      "count": 10
     },
     {
       "id": "korean-us-ko",
@@ -71,7 +71,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-26T23:35:01Z",
       "first_seen_at": "2026-12-27T05:38:40.248208Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -103,7 +103,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-26T04:25:16Z",
       "first_seen_at": "2026-12-19T05:04:22.377988Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "미국 주별"
       ],
@@ -140,7 +140,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-26T04:09:16Z",
       "first_seen_at": "2026-12-18T05:15:08.560267Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "미국 주별"
       ],
@@ -247,11 +247,11 @@
     {
       "id": "896e0e81a747e5db0f12abe7",
       "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026 - SK hynix",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15cWRDa0lfQXEtNlhpRFVkZURNWTBYSjg1Vk9RbHhjWTdBUm0zaHJpbFoxZ3NIa2lvQkkzc1hKOV9Rakp0MjR1TEJjY0Q5QXZIOE5TYXZUbERCQ1kzMzFKNkxLWQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMMGRWTGlENWhCb0owekJDR1ZvbGRWWFd0aDBZZnhsaFVZS1RBcGdZcTh1N1dGMC1IRlZkZTBKT1h4YVR1UFVMV1p5a0JfYVliNG1rbW9idk1DdXRPSlBiQ2N3?oc=5",
       "publisher": "SK hynix",
-      "published_at": "2026-12-24T06:22:50Z",
+      "published_at": "2026-12-24T06:22:49Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -293,7 +293,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-17T08:00:00Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -370,7 +370,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-17T05:56:05Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -414,7 +414,7 @@
       "publisher": "commerce.gov",
       "published_at": "2026-12-16T08:00:00Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -454,7 +454,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-12-15T08:00:00Z",
       "first_seen_at": "2026-12-16T05:54:58.053852Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -531,7 +531,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-15T06:03:15Z",
       "first_seen_at": "2026-12-15T10:02:26.918320Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -693,7 +693,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-10T08:00:00Z",
       "first_seen_at": "2026-12-24T22:49:20.360051Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -733,7 +733,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T08:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -814,7 +814,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -854,7 +854,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -894,7 +894,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -934,7 +934,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T13:08:39.719511Z",
       "categories": [
         "미국 연방정부"
       ],
