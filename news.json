@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:08:39.719511Z",
+  "updated_at": "2026-12-27T22:12:39.938509Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -65,82 +65,13 @@
   ],
   "articles": [
     {
-      "id": "746a2da3ff8fb17d149cacf1",
-      "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ - SK hynix",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVeE0yVUJHdFpDS3VkdndDZVRNLW9IdUJaeEEwMnNDeDlvdG5Qd1gwcHVZV2N1N2RoV0dUa0FrQWxZc1dRZUkwSVRNSVRoQ1l4RUYyc1BBN2VsdElkT2xV?oc=5",
-      "publisher": "SK hynix",
-      "published_at": "2026-12-26T23:35:01Z",
-      "first_seen_at": "2026-12-27T05:38:40.248208Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
-      "categories": [
-        "기업·프로젝트",
-        "한국 기업의 미국 진출"
-      ],
-      "source_ids": [
-        "company-project",
-        "korean-us-en"
-      ],
-      "source_names": [
-        "반도체 기업 공식 발표",
-        "한국 기업의 미국 반도체 사업 — 영문"
-      ],
-      "kinds": [
-        "기업 공식"
-      ],
-      "allowed_domains": [
-        "investors.micron.com",
-        "news.samsung.com",
-        "news.skhynix.com",
-        "newsroom.intel.com",
-        "pr.tsmc.com"
-      ],
-      "ai_status": "error"
-    },
-    {
-      "id": "07b5c58e252095f5d0dacb45",
-      "title": "Governor Abbott Announces Texas Semiconductor Innovation Fund Grant To Neuralink - Texas Office of the Governor (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU3F2cUFuTVBsRDBZMlY4X3hyTW8yQ21wc0hubHBqNlBwcmdOYUE0Umw0TUJRUUVVbklMUHpQUGtaSDlVVXI2SXJqS1BTMWRqb3B1Zk9LeVIzZUhQR012STJ4RktJUFNuVmNDYnUtY0M3a2V0SkVIR1lkNGNjcXM1YmJwaU1oV1RYcVpoV2lMTnNDQ3JMT3d3YWptYnJMakt4SEROdEZ4OGY3cTRQVE5KWm9n?oc=5",
-      "publisher": "Texas Office of the Governor (.gov)",
-      "published_at": "2026-12-26T04:25:16Z",
-      "first_seen_at": "2026-12-19T05:04:22.377988Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
-      "categories": [
-        "미국 주별"
-      ],
-      "source_ids": [
-        "texas"
-      ],
-      "source_names": [
-        "텍사스 주지사실"
-      ],
-      "kinds": [
-        "공식 기관"
-      ],
-      "allowed_domains": [
-        "gov.texas.gov"
-      ],
-      "ai_status": "translated",
-      "title_ko": "애벗 주지사, 뉴럴링크 대상 텍사스 반도체 혁신 펀드(TSIF) 보조금 지원 발표 - 텍사스 주지사실",
-      "summary_ko": "",
-      "key_points_ko": [],
-      "is_semiconductor": true,
-      "display_categories": [
-        "미국 주별"
-      ],
-      "summary_basis": "title_only",
-      "body_status": "link_resolution_failed",
-      "ai_processed": true,
-      "hidden": false,
-      "ai_updated_at": "2026-12-19T21:14:00.282591Z"
-    },
-    {
       "id": "e903078e5ff640181444c707",
       "title": "Governor Abbott Announces Texas Semiconductor Innovation Fund Grant To Quantum Global Technologies - Texas Office of the Governor (.gov)",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdWRDWE5aUUJwb05uT0VnMy1UbWFOMVBXSTNjeTJrUy10OExpTTBvZHdBYi1NbDJUM1lnVExHdXpTVzdpNnIwWWt5ZzcwTkFSd0NZcmlIWVMxNlRjMlluZkZXM3RGUFNsRXlVVWxXaHpMWmdjVlpBLVF0aTc4amJTNnVLWnVNcG82bjJ3MXpRUnV1a09hMGJmZWF2d3ZLRWYtb1EwNFRGV1RBTXliUDFGYmNHdVBRdU9SUkpnSnpEbUpzaHNlNzVzVFdyQ0h4QQ?oc=5",
       "publisher": "Texas Office of the Governor (.gov)",
-      "published_at": "2026-12-26T04:09:16Z",
+      "published_at": "2026-12-27T06:49:39Z",
       "first_seen_at": "2026-12-18T05:15:08.560267Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "미국 주별"
       ],
@@ -169,6 +100,87 @@
       "ai_processed": true,
       "hidden": false,
       "ai_updated_at": "2026-12-18T12:38:56.100456Z"
+    },
+    {
+      "id": "746a2da3ff8fb17d149cacf1",
+      "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ - SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVeE0yVUJHdFpDS3VkdndDZVRNLW9IdUJaeEEwMnNDeDlvdG5Qd1gwcHVZV2N1N2RoV0dUa0FrQWxZc1dRZUkwSVRNSVRoQ1l4RUYyc1BBN2VsdElkT2xV?oc=5",
+      "publisher": "SK hynix",
+      "published_at": "2026-12-26T23:35:01Z",
+      "first_seen_at": "2026-12-27T05:38:40.248208Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
+      "categories": [
+        "기업·프로젝트",
+        "한국 기업의 미국 진출"
+      ],
+      "source_ids": [
+        "company-project",
+        "korean-us-en"
+      ],
+      "source_names": [
+        "반도체 기업 공식 발표",
+        "한국 기업의 미국 반도체 사업 — 영문"
+      ],
+      "kinds": [
+        "기업 공식"
+      ],
+      "allowed_domains": [
+        "investors.micron.com",
+        "news.samsung.com",
+        "news.skhynix.com",
+        "newsroom.intel.com",
+        "pr.tsmc.com"
+      ],
+      "ai_status": "translated",
+      "title_ko": "SK하이닉스, 'HBM4E' 개발 완료 및 양산 돌입",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "기업·프로젝트"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-27T22:13:40.667769Z"
+    },
+    {
+      "id": "07b5c58e252095f5d0dacb45",
+      "title": "Governor Abbott Announces Texas Semiconductor Innovation Fund Grant To Neuralink - Texas Office of the Governor (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU3F2cUFuTVBsRDBZMlY4X3hyTW8yQ21wc0hubHBqNlBwcmdOYUE0Umw0TUJRUUVVbklMUHpQUGtaSDlVVXI2SXJqS1BTMWRqb3B1Zk9LeVIzZUhQR012STJ4RktJUFNuVmNDYnUtY0M3a2V0SkVIR1lkNGNjcXM1YmJwaU1oV1RYcVpoV2lMTnNDQ3JMT3d3YWptYnJMakt4SEROdEZ4OGY3cTRQVE5KWm9n?oc=5",
+      "publisher": "Texas Office of the Governor (.gov)",
+      "published_at": "2026-12-26T04:25:16Z",
+      "first_seen_at": "2026-12-19T05:04:22.377988Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
+      "categories": [
+        "미국 주별"
+      ],
+      "source_ids": [
+        "texas"
+      ],
+      "source_names": [
+        "텍사스 주지사실"
+      ],
+      "kinds": [
+        "공식 기관"
+      ],
+      "allowed_domains": [
+        "gov.texas.gov"
+      ],
+      "ai_status": "translated",
+      "title_ko": "애벗 주지사, 뉴럴링크 대상 텍사스 반도체 혁신 펀드(TSIF) 보조금 지원 발표 - 텍사스 주지사실",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "미국 주별"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-19T21:14:00.282591Z"
     },
     {
       "id": "ab0748a7ce7f984c9284c563",
@@ -251,7 +263,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-24T06:22:49Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -293,7 +305,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-17T08:00:00Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -370,7 +382,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-17T05:56:05Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -414,7 +426,7 @@
       "publisher": "commerce.gov",
       "published_at": "2026-12-16T08:00:00Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -454,7 +466,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-12-15T08:00:00Z",
       "first_seen_at": "2026-12-16T05:54:58.053852Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -531,7 +543,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-15T06:03:15Z",
       "first_seen_at": "2026-12-15T10:02:26.918320Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -693,7 +705,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-10T08:00:00Z",
       "first_seen_at": "2026-12-24T22:49:20.360051Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -733,7 +745,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T08:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -814,7 +826,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -854,7 +866,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -894,7 +906,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -934,7 +946,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-27T13:08:39.719511Z",
+      "last_seen_at": "2026-12-27T22:12:39.938509Z",
       "categories": [
         "미국 연방정부"
       ],
