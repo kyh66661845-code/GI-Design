@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:59:45.958842Z",
+  "updated_at": "2026-12-29T19:54:45.333361Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -30,7 +30,7 @@
       "id": "company-project",
       "name": "반도체 기업 공식 발표",
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     {
       "id": "korean-us-en",
@@ -71,7 +71,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-28T15:28:53Z",
       "first_seen_at": "2026-12-18T05:15:08.560267Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "미국 주별"
       ],
@@ -108,7 +108,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-28T14:56:16Z",
       "first_seen_at": "2026-12-25T22:49:47.274496Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "미국 주별"
       ],
@@ -145,7 +145,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-28T06:16:19Z",
       "first_seen_at": "2026-12-27T05:38:40.248208Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -189,7 +189,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-26T04:25:16Z",
       "first_seen_at": "2026-12-19T05:04:22.377988Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "미국 주별"
       ],
@@ -263,7 +263,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-24T06:22:49Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -297,47 +297,6 @@
       "ai_processed": true,
       "hidden": true,
       "ai_updated_at": "2026-12-17T22:00:58.034675Z"
-    },
-    {
-      "id": "ea7a85a8bb07d2d55c25b4c3",
-      "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81dGMzcHkwTnZHX2w0SzlOUV9vRVprMHpINlJiRGNlQkthZDlKZFVsYjZUdHRXZDJUbkhqdWZDczY0OVFvR0JMNXFISjRPZw?oc=5",
-      "publisher": "TSMC",
-      "published_at": "2026-12-17T08:00:00Z",
-      "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
-      "categories": [
-        "기업·프로젝트"
-      ],
-      "source_ids": [
-        "company-project"
-      ],
-      "source_names": [
-        "반도체 기업 공식 발표"
-      ],
-      "kinds": [
-        "기업 공식"
-      ],
-      "allowed_domains": [
-        "investors.micron.com",
-        "news.samsung.com",
-        "news.skhynix.com",
-        "newsroom.intel.com",
-        "pr.tsmc.com"
-      ],
-      "ai_status": "translated",
-      "title_ko": "TSMC, 텍사스에 첨단 반도체 팹 건설 및 운영 계획 발표 - TSMC",
-      "summary_ko": "",
-      "key_points_ko": [],
-      "is_semiconductor": true,
-      "display_categories": [
-        "기업·프로젝트"
-      ],
-      "summary_basis": "title_only",
-      "body_status": "link_resolution_failed",
-      "ai_processed": true,
-      "hidden": false,
-      "ai_updated_at": "2026-12-17T22:00:52.513264Z"
     },
     {
       "id": "d086c0d872e7d9754a4d029d",
@@ -382,7 +341,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-17T05:56:05Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -420,13 +379,54 @@
       "ai_updated_at": "2026-12-17T22:01:04.645416Z"
     },
     {
+      "id": "ea7a85a8bb07d2d55c25b4c3",
+      "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas - TSMC",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPU09lMnZOTGY1VkdNdVFCZGRvZmQyZzNqRHVicGZ5akpXcTRKbi1MMTNTN3pXQ2VPa0xuVDV6N05neVVXTmQ4RnJ2R0pzX041UnBLVFh6VUlyM21uZXpaWUMxRTNJZXZkcEcwYzdBNEsxeHNqTmhCM0VxVmlUYmFUNHdJdE1iOXRfNm9JU0FBMzRTdmNTb251clRjNWhSRUJUVUF1M0hVT2FhUDhmUU9udndPYVNNNTBxNEtJakhpWDk4Rkd1WlRYTlVGdXdZMHNKd3RLSGlvZVZRTDk5OS0xV3dGd0xCODFyTngzZ041aGs1Q3JacEFlazA2dkxCNVdtVmxKeXVnMDN2ODJUaUh4ZGY4UzZSWUNiU2JuNmIwYmFTcW03NnJSU2RUZVhWb3psSTRoOWREX3c4RF9wVGZhbDZn?oc=5",
+      "publisher": "TSMC",
+      "published_at": "2026-12-17T02:33:33Z",
+      "first_seen_at": "2026-12-17T00:00:34.163351Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
+      "categories": [
+        "기업·프로젝트"
+      ],
+      "source_ids": [
+        "company-project"
+      ],
+      "source_names": [
+        "반도체 기업 공식 발표"
+      ],
+      "kinds": [
+        "기업 공식"
+      ],
+      "allowed_domains": [
+        "investors.micron.com",
+        "news.samsung.com",
+        "news.skhynix.com",
+        "newsroom.intel.com",
+        "pr.tsmc.com"
+      ],
+      "ai_status": "translated",
+      "title_ko": "TSMC, 텍사스에 첨단 반도체 팹 건설 및 운영 계획 발표 - TSMC",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [
+        "기업·프로젝트"
+      ],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": false,
+      "ai_updated_at": "2026-12-17T22:00:52.513264Z"
+    },
+    {
       "id": "ee20dbf23d52cc106afd8102",
       "title": "Trump Administration Secures an Additional $96 Billion U.S. Semiconductor Manufacturing Investment from Samsung for a Total of $133 Billion - commerce.gov",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFkyTVF4Yl9mal9qRkxETjRtSVU4S2xEUkVuWDJPSFJRRF9yS3I0RWNaQ3JkQ2hTaHgzTTN2bU93NHJFYU9sMG5xNDAzNWdiM0V2eTk0dk9oemp5anc3WGlpVGYxTjZ4SU5RUUt6WFoyMEdOdXRyYXVGeXVzTHpiVjBBcXBTWFY0aW1BTVVWYXFXV0hwQjlSVjRZOER6Zm9RN1V6Tk5yYU8xdThsdGVIYTNkX0F3aTc1SktrTg?oc=5",
       "publisher": "commerce.gov",
       "published_at": "2026-12-16T08:00:00Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -466,7 +466,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-12-15T08:00:00Z",
       "first_seen_at": "2026-12-16T05:54:58.053852Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -543,7 +543,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-15T06:03:15Z",
       "first_seen_at": "2026-12-15T10:02:26.918320Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -705,7 +705,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-10T08:00:00Z",
       "first_seen_at": "2026-12-24T22:49:20.360051Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -745,7 +745,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T08:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -826,7 +826,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -866,7 +866,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -906,7 +906,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -946,7 +946,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-29T06:59:45.958842Z",
+      "last_seen_at": "2026-12-29T19:54:45.333361Z",
       "categories": [
         "미국 연방정부"
       ],
