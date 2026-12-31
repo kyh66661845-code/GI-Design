@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30T23:35:51.271917Z",
+  "updated_at": "2026-12-31T06:12:19.402991Z",
   "topic": "semiconductor",
   "source_results": [
     {
       "id": "us-federal",
       "name": "미국 연방기관",
       "status": "ok",
-      "count": 8
+      "count": 9
     },
     {
       "id": "texas",
@@ -71,7 +71,35 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-12-30T17:03:37Z",
       "first_seen_at": "2026-12-30T23:35:51.271917Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
+      "categories": [
+        "미국 연방정부"
+      ],
+      "source_ids": [
+        "us-federal"
+      ],
+      "source_names": [
+        "미국 연방기관"
+      ],
+      "kinds": [
+        "공식 기관"
+      ],
+      "allowed_domains": [
+        "commerce.gov",
+        "energy.gov",
+        "federalregister.gov",
+        "nist.gov"
+      ],
+      "ai_status": "error"
+    },
+    {
+      "id": "ee2e97450a3990526769c079",
+      "title": "7020-02 INTERNATIONAL TRADE COMMISSION [Investigation No. 337-TA-1535] Certain Semiconductor Devices, Products Containing Same, - Federal Register (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxM0xTa1ppX1hVSjdVMUc2WjRZN1JGMk5HdWxxUFRvUmpYY0c0X0ZGWG9EZjU2NzY4OTFOdl9COUpPX2FDbUFHcFl1ZkFYWDZZbmlHeGZocFJMUUdvZ0pYQmpXMFpuazVjdXRGMQ?oc=5",
+      "publisher": "Federal Register (.gov)",
+      "published_at": "2026-12-30T14:25:27Z",
+      "first_seen_at": "2026-12-31T06:12:19.402991Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -99,7 +127,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-28T15:28:53Z",
       "first_seen_at": "2026-12-18T05:15:08.560267Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "미국 주별"
       ],
@@ -136,7 +164,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-28T14:56:16Z",
       "first_seen_at": "2026-12-25T22:49:47.274496Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "미국 주별"
       ],
@@ -173,7 +201,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-26T23:35:01Z",
       "first_seen_at": "2026-12-27T05:38:40.248208Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -217,7 +245,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-26T04:25:16Z",
       "first_seen_at": "2026-12-19T05:04:22.377988Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "미국 주별"
       ],
@@ -291,7 +319,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-24T06:22:49Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -369,7 +397,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-17T05:56:05Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -413,7 +441,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-17T02:33:33Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -454,7 +482,7 @@
       "publisher": "commerce.gov",
       "published_at": "2026-12-16T08:00:00Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -494,7 +522,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-12-15T08:00:00Z",
       "first_seen_at": "2026-12-16T05:54:58.053852Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -571,7 +599,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-15T06:03:15Z",
       "first_seen_at": "2026-12-15T10:02:26.918320Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -733,7 +761,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-10T08:00:00Z",
       "first_seen_at": "2026-12-24T22:49:20.360051Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -773,7 +801,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T08:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -854,7 +882,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -894,7 +922,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -934,7 +962,7 @@
       "publisher": "Department of Energy (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-04T07:52:35.481485Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -974,7 +1002,7 @@
       "publisher": "NIST Computer Security Resource Center | CSRC (.gov)",
       "published_at": "2026-12-02T08:00:00Z",
       "first_seen_at": "2026-12-03T07:08:40.880094Z",
-      "last_seen_at": "2026-12-30T23:35:51.271917Z",
+      "last_seen_at": "2026-12-31T06:12:19.402991Z",
       "categories": [
         "미국 연방정부"
       ],
