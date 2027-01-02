@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:47:56.849816Z",
+  "updated_at": "2027-01-02T06:01:54.647765Z",
   "topic": "semiconductor",
   "source_results": [
     {
@@ -36,7 +36,7 @@
       "id": "korean-us-en",
       "name": "한국 기업의 미국 반도체 사업 — 영문",
       "status": "ok",
-      "count": 5
+      "count": 3
     },
     {
       "id": "korean-us-ko",
@@ -71,7 +71,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-12-30T17:03:37Z",
       "first_seen_at": "2026-12-30T23:35:51.271917Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -111,7 +111,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-12-30T14:25:27Z",
       "first_seen_at": "2026-12-31T06:12:19.402991Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -151,7 +151,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-28T15:28:53Z",
       "first_seen_at": "2026-12-18T05:15:08.560267Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "미국 주별"
       ],
@@ -188,7 +188,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-28T14:56:16Z",
       "first_seen_at": "2026-12-25T22:49:47.274496Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "미국 주별"
       ],
@@ -225,7 +225,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-26T23:35:01Z",
       "first_seen_at": "2026-12-27T05:38:40.248208Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -269,7 +269,7 @@
       "publisher": "Texas Office of the Governor (.gov)",
       "published_at": "2026-12-26T04:25:16Z",
       "first_seen_at": "2026-12-19T05:04:22.377988Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "미국 주별"
       ],
@@ -337,48 +337,6 @@
       "ai_updated_at": "2026-12-23T13:41:59.475155Z"
     },
     {
-      "id": "896e0e81a747e5db0f12abe7",
-      "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026 - SK hynix",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMMGRWTGlENWhCb0owekJDR1ZvbGRWWFd0aDBZZnhsaFVZS1RBcGdZcTh1N1dGMC1IRlZkZTBKT1h4YVR1UFVMV1p5a0JfYVliNG1rbW9idk1DdXRPSlBiQ2N3?oc=5",
-      "publisher": "SK hynix",
-      "published_at": "2026-12-24T06:22:49Z",
-      "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
-      "categories": [
-        "기업·프로젝트",
-        "한국 기업의 미국 진출"
-      ],
-      "source_ids": [
-        "company-project",
-        "korean-us-en"
-      ],
-      "source_names": [
-        "반도체 기업 공식 발표",
-        "한국 기업의 미국 반도체 사업 — 영문"
-      ],
-      "kinds": [
-        "기업 공식"
-      ],
-      "allowed_domains": [
-        "investors.micron.com",
-        "news.samsung.com",
-        "news.skhynix.com",
-        "newsroom.intel.com",
-        "pr.tsmc.com"
-      ],
-      "ai_status": "translated",
-      "title_ko": "서로 다른 AI 서비스에는 서로 다른 '최적 메모리' 솔루션이 필요: SK하이닉스, IEDM 2026에서 디바이스와 AI 시스템을 연결하는 차세대 HBM STCO 플랫폼 공개 - SK하이닉스",
-      "summary_ko": "",
-      "key_points_ko": [],
-      "is_semiconductor": true,
-      "display_categories": [],
-      "summary_basis": "title_only",
-      "body_status": "link_resolution_failed",
-      "ai_processed": true,
-      "hidden": true,
-      "ai_updated_at": "2026-12-17T22:00:58.034675Z"
-    },
-    {
       "id": "d086c0d872e7d9754a4d029d",
       "title": "SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026 - SK hynix",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOFdwUzBONDJ3NmNTOTFnSThVNEVBUmdVSmhOWXFXUGZXaWJmaVQtZmdOcDJXbHpoNkhHSVluOXBIeTFwQk9kbEZTNzBvRjUtNTc0VnhOWC1CejViMnFTUXlSU2x5akEwamNVU1BreGxmVzdHdjJRWDNza1FGUGxDNGpuZHFxc29mR1FEcXJwU0NYWUdJVEpNbHl0NHprOUo0MTNDbEhiVmNTUklxX1ZiQmg4aEZKbkcwWTY5OWd5VQ?oc=5",
@@ -421,7 +379,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-17T08:00:00Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "기업·프로젝트"
       ],
@@ -456,13 +414,55 @@
       "ai_updated_at": "2026-12-17T22:00:52.513264Z"
     },
     {
+      "id": "896e0e81a747e5db0f12abe7",
+      "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026 - SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRmg2WUdBV3ZscmJubFZKbnFCdDZ6NTIyR3NnLWYyQjZNT2pMclVUQWVTMVlSM2lVZTQzWFl2TEszX3lhdjFiLWE1Y1VRVHlDaEtveEc3QzBaaGZnV1E0?oc=5",
+      "publisher": "SK hynix",
+      "published_at": "2026-12-17T05:56:05Z",
+      "first_seen_at": "2026-12-17T12:56:51.917009Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
+      "categories": [
+        "기업·프로젝트",
+        "한국 기업의 미국 진출"
+      ],
+      "source_ids": [
+        "company-project",
+        "korean-us-en"
+      ],
+      "source_names": [
+        "반도체 기업 공식 발표",
+        "한국 기업의 미국 반도체 사업 — 영문"
+      ],
+      "kinds": [
+        "기업 공식"
+      ],
+      "allowed_domains": [
+        "investors.micron.com",
+        "news.samsung.com",
+        "news.skhynix.com",
+        "newsroom.intel.com",
+        "pr.tsmc.com"
+      ],
+      "ai_status": "translated",
+      "title_ko": "서로 다른 AI 서비스에는 서로 다른 '최적 메모리' 솔루션이 필요: SK하이닉스, IEDM 2026에서 디바이스와 AI 시스템을 연결하는 차세대 HBM STCO 플랫폼 공개 - SK하이닉스",
+      "summary_ko": "",
+      "key_points_ko": [],
+      "is_semiconductor": true,
+      "display_categories": [],
+      "summary_basis": "title_only",
+      "body_status": "link_resolution_failed",
+      "ai_processed": true,
+      "hidden": true,
+      "ai_updated_at": "2026-12-17T22:00:58.034675Z"
+    },
+    {
       "id": "a91680eef71162e406fbe170",
       "title": "AOS 3D DRAM - SK hynix",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pNnJvV3kyRlBzN05ORTlldFpBU0pldm1UTmZUZXI4UjI1RnREZjNaOG9GbDBIRGdNOFNORTZMd0w1OHFGSi1ZZlpJbUE0UEVZRHRSVzRvNA?oc=5",
       "publisher": "SK hynix",
       "published_at": "2026-12-17T05:56:05Z",
       "first_seen_at": "2026-12-17T12:56:51.917009Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -506,7 +506,7 @@
       "publisher": "commerce.gov",
       "published_at": "2026-12-16T08:00:00Z",
       "first_seen_at": "2026-12-17T00:00:34.163351Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -546,7 +546,7 @@
       "publisher": "Federal Register (.gov)",
       "published_at": "2026-12-15T08:00:00Z",
       "first_seen_at": "2026-12-16T05:54:58.053852Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -623,7 +623,7 @@
       "publisher": "SK hynix",
       "published_at": "2026-12-15T06:03:15Z",
       "first_seen_at": "2026-12-15T10:02:26.918320Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "기업·프로젝트",
         "한국 기업의 미국 진출"
@@ -785,7 +785,7 @@
       "publisher": "National Institute of Standards and Technology (.gov)",
       "published_at": "2026-12-10T08:00:00Z",
       "first_seen_at": "2026-12-24T22:49:20.360051Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "미국 연방정부"
       ],
@@ -825,7 +825,7 @@
       "publisher": "TSMC",
       "published_at": "2026-12-04T08:00:00Z",
       "first_seen_at": "2026-12-05T07:39:55.178411Z",
-      "last_seen_at": "2027-01-01T19:47:56.849816Z",
+      "last_seen_at": "2027-01-02T06:01:54.647765Z",
       "categories": [
         "기업·프로젝트"
       ],
